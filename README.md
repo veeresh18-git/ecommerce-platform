@@ -7,7 +7,7 @@ ShopCloud is a fictional online shop that deploys by hand once a month, breaks d
 | Phase | Topic | Status |
 |---|---|---|
 | 1 | [Foundations: Linux, networking, Git](docs/phases/phase-01-foundations.md) | Ready |
-| 2 | Application: four FastAPI and web services | Not written yet |
+| 2 | [Application: three FastAPI services and a web page](docs/phases/phase-02-application.md) | Ready |
 | 3 | Containers | Not written yet |
 | 4 | CI and security | Not written yet |
 | 5 | Kubernetes core | Not written yet |
@@ -21,8 +21,18 @@ ShopCloud is a fictional online shop that deploys by hand once a month, breaks d
 
 ## Start here
 
-1. Read the [Phase 1 guide](docs/phases/phase-01-foundations.md).
-2. Work through the [Phase 1 labs](docs/labs/phase-01-labs.md), one day at a time.
-3. Keep the [cheat sheet](docs/handouts/phase-01-cheatsheet.md) open.
+1. Read the guide of the current phase, linked above.
+2. Work through its labs, one day at a time: [Phase 1](docs/labs/phase-01-labs.md), [Phase 2](docs/labs/phase-02-labs.md).
+3. Keep the cheat sheets open: [Phase 1](docs/handouts/phase-01-cheatsheet.md), [Phase 2](docs/handouts/phase-02-cheatsheet.md).
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first pull request.
+
+## Run the shop
+
+After the Day 6 setup:
+
+```bash
+automation/bash/shop.sh start        # then open http://localhost:3000
+automation/bash/smoke-test.sh        # buys one product
+automation/bash/shop.sh stop
+```

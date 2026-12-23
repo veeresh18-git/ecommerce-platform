@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ShopCloud</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <h1>ShopCloud</h1>
+      <p>Everything for your desk</p>
+    </header>
+    <main>
+      <p id="message" role="status"></p>
+      <ul id="products"></ul>
+    </main>
+    <template id="product-template">
+      <li>
+        <h2></h2>
+        <p class="description"></p>
+        <p class="price"></p>
+        <p class="stock"></p>
+        <form>
+          <label>Quantity <input name="quantity" type="number" min="1" max="100" value="1" required></label>
+          <button>Buy</button>
+        </form>
+      </li>
+    </template>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

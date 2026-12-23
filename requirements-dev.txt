@@ -1,0 +1,4 @@
+# Tools for developers. Never installed in a production image.
+pytest==9.2.0
+ruff==0.17.8
+httpx2==2.18.1
